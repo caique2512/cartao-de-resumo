@@ -1,0 +1,14 @@
+body {
+    background-color: #E1E9FF;
+    background: url(../imagens/pattern-background-desktop.svg) no-repeat wi;
+}
+
+.card-principal .img-principal {
+    width: 100%;
+    position: relative;
+    z-index: 0;
+}
+
+.card-principal {
+   
+}

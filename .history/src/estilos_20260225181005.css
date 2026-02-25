@@ -1,0 +1,98 @@
+body {
+    background: url(../imagens/pattern-background-desktop.svg) no-repeat;
+    background-size: contain;
+    background-color: #E1E9FF;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.card-principal{
+    background-color: white;
+    width: 28.125rem;
+    margin: 0 auto;
+    position: absolute;
+    z-index: 99;
+    border-radius: 20px;
+    height: 600px;
+}
+
+.card-principal img {
+    border-radius: 20px 20px 0px 0px;
+}
+
+.card-principal .titulo {
+    display: flex;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #2B333E;
+    font-size: 1.55rem;
+    margin-top: 40px;
+}
+
+.card-principal .subtitulo {
+    background-color: aqua;
+    width: 50%;
+    jud
+}
+
+.card-principal .pedido {
+    background-color: #F6FAFD;
+    width: 330px;
+    display: flex;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 20px;
+    align-items: center;
+}
+
+.card-principal a{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.card-principal .pedido img{
+    width: 40px;
+    margin-right: 10px;
+}
+
+.card-principal .pedido p {
+    display: block;
+    flex-direction: column;
+    margin-right: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.845rem;
+}
+
+.ativo {
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.btn {
+    background-color: #382AE3;
+    border: none;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding: 15px;
+    width: 330px;
+    border-radius: 10px;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px #382AE3;
+}
+
+.card-principal h2 {
+    font-size: 0.870rem;
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+    color: #9e9daa;
+    font-weight: 500;
+}

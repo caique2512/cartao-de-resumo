@@ -1,0 +1,16 @@
+body {
+    
+    background: url(../imagens/pattern-background-desktop.svg) no-repeat;
+    background-size: cover;
+
+}
+
+.card-principal .img-principal {
+    width: 100%;
+    position: relative;
+    z-index: 0;
+}
+
+.card-principal {
+   
+}

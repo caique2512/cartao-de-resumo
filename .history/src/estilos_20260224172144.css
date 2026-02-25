@@ -1,0 +1,11 @@
+body {
+    background-color: #E1E9FF;
+    background: url(../imagens/pattern-background-desktop.svg) no-repeat;
+    background-size: cover;
+}
+
+.card-principal{
+    background-color: white;
+    width: 28.125rem;
+    padding: 20px;
+}

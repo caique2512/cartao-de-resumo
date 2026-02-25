@@ -1,0 +1,16 @@
+body {
+    background-color: #0036cc;
+    background: url(../imagens/pattern-background-desktop.svg) no-repeat center;
+    
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-principal{
+    background-color: white;
+    width: 28.125rem;
+    margin: 0 auto;
+}

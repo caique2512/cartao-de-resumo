@@ -1,0 +1,32 @@
+body {
+    background: url(../imagens/pattern-background-desktop.svg) no-repeat;
+    background-size: contain;
+    background-color: #E1E9FF;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.card-principal{
+    background-color: white;
+    width: 28.125rem;
+    margin: 0 auto;
+    position: absolute;
+    z-index: 99;
+    border-radius: 20px;
+    display: flex;
+}
+
+.card-principal img {
+    border-radius: 20px 20px 0px 0px;
+}
+
+.card-principal .titulo {
+    width: 100%;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #2B333E;
+    font-size: 1.55remrem;
+}

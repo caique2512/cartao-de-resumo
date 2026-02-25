@@ -1,0 +1,13 @@
+body {
+    background-color: #E1E9FF;
+}
+
+.card-principal .img-principal {
+    width: 100%;
+    position: relative;
+    z-index: 0;
+}
+
+.card-principal {
+    
+}
